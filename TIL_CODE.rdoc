@@ -15,3 +15,17 @@
 === import 단어
  : 외부 기능(모듈, 라이브러리) 사용할 때 맨 첫 줄에 추가하기 (중간에 넣어도 작동은 하나 가독성 차이)
    추가 안한다면 NameError 발생
+
+=== random.choice(리스트)
+ : 리스트 중 랜덤으로 하나 출력
+    ex) fruits = ["apple", "banana", "cherry"]
+        fruit = random.choice(fruits)
+        print(f"지금 꺼내 먹을 과일은 {fruit}입니다.")
+    출력 => 지금 꺼내 먹을 과일은 cherry 입니다.
+
+=== input("문장 ")
+ : 사용자한테 질문해서 입력값 받기
+   ex) dayoff = input("너 오늘 몇 시에 퇴근해? ")
+        print(f"{dayoff} 퇴근이구나! 화이팅!!")
+    출력 => 너 오늘 몇 시에 퇴근해? 6시
+            6시 퇴근이구나! 화이팅!!
